@@ -5,8 +5,13 @@
 	<meta charset="utf-8"/>
 	<meta content="width=device-width, initial-scale=1" name="viewport"/>
 	<title> Amar Ahmane &bull; Teaching </title>
+	<!-- KaTeX 0.16.25 -->
+	<link href="vendor/katex/katex.min.css" rel="stylesheet"/>
+	<script defer src="vendor/katex/katex.min.js"></script>
+	<script defer src="vendor/katex/contrib/auto-render.min.js"></script>
 	<link href="css/style.css" rel="stylesheet"/>
 	<link href="css/fonts.css" rel="stylesheet"/>
+	<link href="css/teaching.css" rel="stylesheet"/>
 </head>
 <body>
 	<nav>
@@ -44,122 +49,124 @@
 				pos&eacute;s aux &eacute;l&egrave;ves de MP* et MP** du Lyc&eacute;e Thiers (Marseille) <a href="https://perso.eleves.ens-rennes.fr/people/giovanni.lebaron/oraux_thiers.pdf">ici</a>.
 				Le document est propos&eacute; par un ami de l'ENS Rennes (Giovanni Lebaron).
 			</p>
-			<h4>Kh&ocirc;lles MPI/MPI*, Lyc&eacute;e Paul Val&eacute;ry, ann&eacute;e scolaire 2024/2025</h4>
-			<table>
-<!-- <thead>
-									<tr>
-										<th scope="col">Semaine</th>
-										<th scope="col">Thème</th>
-										<th scope="col">Groupes</th>
-										<th scope="col">Handle</th>
-									</tr>
-								</thead> -->
-								<tbody>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S1</td>
-										<td>Groupes, Anneaux, Corps</td>
-										<td>Groupes 12 &amp; 10</td>
-										<td>&eacute;nonc&eacute;s non disponibles</td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S2</td>
-										<td>Polyn&ocirc;mes et r&eacute;vision d'alg&egrave;bre lin&eacute;aire</td>
-										<td>Groupes 9 &amp; 11</td>
-										<td><a href="./src/colles/2024/s2/public.pdf">&eacute;nonc&eacute;s</a></td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S3</td>
-										<td>Topologie des espaces vectoriels norm&eacute;s</td>
-										<td>Groupes 4 &amp; 2</td>
-										<td><a href="./src/colles/2024/s3/public.pdf">&eacute;nonc&eacute;s</a> et <a href="./src/colles/2024/s3/public_corr.pdf">&eacute;l&eacute;ments de r&eacute;ponse</a></td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S4</td>
-										<td>S&eacute;ries num&eacute;riques</td>
-										<td>Groupes 3 &amp; 1</td>
-										<td><a href="./src/colles/2024/s4/public.pdf">&eacute;nonc&eacute;s</a> et <a href="./src/colles/2024/s4/public_retour.pdf">&eacute;l&eacute;ments de r&eacute;ponse</a></td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S5</td>
-										<td>EVN, applications lin&eacute;aires continues et suites de fonctions</td>
-										<td>Groupes 8 &amp; 12</td>
-										<td><a href="./src/colles/2024/s5/public_corr.pdf">&eacute;nonc&eacute;s et &eacute;l&eacute;ments de r&eacute;ponse</a></td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S6</td>
-										<td>Suites et s&eacute;ries de fonctions</td>
-										<td>Groupes 7 &amp; 13</td>
-										<td><a href="./src/colles/2024/s6/public_corr.pdf">&eacute;nonc&eacute;s et &eacute;l&eacute;ments de r&eacute;ponse</a></td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S7</td>
-										<td>S&eacute;ries enti&egrave;res</td>
-										<td>Groupes 2 &amp; 4</td>
-										<td><a href="./src/colles/2024/s7/public_corr.pdf">&eacute;nonc&eacute;s et &eacute;l&eacute;ments de r&eacute;ponse</a></td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S8</td>
-										<td>S&eacute;ries enti&egrave;res</td>
-										<td>Groupes 5 &amp; 3</td>
-										<td><a href="./src/colles/2024/s8/public_corr.pdf">&eacute;nonc&eacute;s et &eacute;l&eacute;ments de r&eacute;ponse</a></td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S9</td>
-										<td>Polyn&ocirc;mes d'endomorphismes et d&eacute;but de la r&eacute;duction</td>
-										<td>Groupes 10 &amp; 8</td>
-										<td><a href="./src/colles/2024/s9/public_corr.pdf">&eacute;nonc&eacute;s et &eacute;l&eacute;ments de r&eacute;ponse</a></td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S10</td>
-										<td>R&eacute;duction</td>
-										<td>Groupes 13 &amp; 9</td>
-										<td><a href="./src/colles/2024/s10/public.pdf">&eacute;nonc&eacute;s</a></td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S11</td>
-										<td>R&eacute;duction</td>
-										<td>Groupes 4 &amp; 6 (rattrapage)</td>
-										<td><a href="./src/colles/2024/s11/public_corr.pdf">&eacute;nonc&eacute;s et &eacute;l&eacute;ments de r&eacute;ponse</a></td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S12</td>
-										<td>Fonctions vectorielles de la variable r&eacute;elle</td>
-										<td>Groupe 1+</td>
-										<td><a href="./src/colles/2024/s12/public_corr.pdf">&eacute;nonc&eacute;s et &eacute;l&eacute;ments de r&eacute;ponse</a></td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S13</td>
-										<td>Int&eacute;gration</td>
-										<td>Groupes 8 &amp; 10</td>
-										<td>&eacute;nonc&eacute;s non disponibles</td>
-									</tr>
-									<tr>
-										<th scope="row">📌</th>
-										<td>S14</td>
-										<td>Espaces pr&eacute;hilbertiens</td>
-										<td>Groupes 10 &amp; 12</td>
-										<td><a href="./src/colles/2024/s14/public_corr.pdf">&eacute;nonc&eacute;s et &eacute;l&eacute;ments de r&eacute;ponse</a></td>
-									</tr>
-								</tbody>
-							</table>
-						</article>
-					</main>
-					<footer>
-						<p>Last updated on Wed 29 Jan 2025, 20:24:52. by <a href="https://github.com/PommeBleue/pommebleue.github.io/2dd94ce00dd9d3681bac728a4cfd0603175d2086">2dd94ce00dd9</a></p>
+			<section id="kholles" lang="fr">
+				<h4>Khôlles MPI/MPI*, Lycée Paul Valéry, année scolaire 2024/2025</h4>
+				<p>Voici une sélection des exercices que j’ai posés en khôlle. Je complète progressivement cette section pour y réunir tous les exercices de l’année. Les feuilles complètes sont disponibles dans les <a href="kholles-archives.html">archives par semaine</a>.</p>
+				<div class="topics" role="group" aria-label="Filtrer par thème" hidden>
+					<button type="button" aria-pressed="true" data-topic="">Tous</button>
+					<button type="button" aria-pressed="false" data-topic="algebre">Algèbre</button>
+					<button type="button" aria-pressed="false" data-topic="topologie">Topologie</button>
+					<button type="button" aria-pressed="false" data-topic="analyse">Analyse</button>
+				</div>
+				<ol class="exercises">
+					<li data-topic="algebre">
+						<!-- src/colles/2024/s2/public.pdf#page=2 -->
+						<p>Pour tout entier \(n \geq 1\), on pose \(f_n(x) = \sin(x^n)\). Montrer que la famille \((f_n)_{n \geq 1}\) est libre dans l’espace des fonctions de \(\mathbb{R}\) dans \(\mathbb{R}\).</p>
+						<details>
+							<summary>Voir la solution</summary>
+							<p>Supposons qu’une combinaison linéaire finie \(\sum_{n=1}^N a_n f_n\) soit nulle, avec au moins un coefficient non nul. Soit \(k\) le plus petit indice tel que \(a_k \neq 0\).</p>
+							<p>Divisons la relation par \(x^k\) pour \(x \neq 0\) et faisons tendre \(x\) vers \(0\). Comme \(\sin(x^n) \sim x^n\), seul le terme d’indice \(k\) subsiste à la limite. On obtient donc \(a_k = 0\), d’où la contradiction.</p>
+						</details>
+					</li>
+					<li data-topic="algebre">
+						<!-- src/colles/2024/s2/public.pdf#page=1 -->
+						<p>Soient \(f\) et \(g\) deux endomorphismes d’un espace vectoriel \(E\) de dimension finie. On suppose que \(f \circ g = 0\) et que \(f + g\) est inversible. Montrer que \[ \operatorname{rg}(f) + \operatorname{rg}(g) = \dim E. \]</p>
+						<details>
+							<summary>Voir la solution</summary>
+							<p>Comme \(\operatorname{Im} g \subseteq \ker f\), le théorème du rang donne \(\operatorname{rg}(g) \leq \dim E - \operatorname{rg}(f)\).</p>
+							<p>Dans l’autre sens, la surjectivité de \(f + g\) donne \(E = \operatorname{Im} f + \operatorname{Im} g\). La dimension de cette somme est majorée par la somme des deux rangs.</p>
+						</details>
+					</li>
+					<li data-topic="algebre">
+						<!-- src/colles/2024/s10/public.pdf#page=1 -->
+						<p>Soit \(f\) un endomorphisme d’un espace vectoriel réel de dimension \(3\). On suppose que \(f^4 - f^2 = 0\) et que \(-1\) et \(1\) sont valeurs propres de \(f\). Montrer que \(f\) est diagonalisable.</p>
+						<details>
+							<summary>Voir la solution</summary>
+							<p>Si \(f\) est inversible, on simplifie par \(f^2\) et on obtient \(f^2 = \mathrm{Id}\). Le polynôme \(X^2 - 1\) est scindé à racines simples, donc \(f\) est diagonalisable.</p>
+							<p>Sinon, \(0\) est aussi valeur propre. On a alors trois valeurs propres distinctes en dimension \(3\), ce qui suffit pour conclure.</p>
+						</details>
+					</li>
+					<li data-topic="topologie">
+						<!-- src/colles/2024/s3/public.pdf#page=1 -->
+						<p>Existe-t-il une suite réelle dont l’ensemble des valeurs d’adhérence est \(\mathbb{R}\) tout entier ?</p>
+						<details>
+							<summary>Voir la solution</summary>
+							<p>Oui, il suffit d’énumérer \(\mathbb{Q}\). Pour tout réel \(x\) et tout entier \(k \geq 1\), l’intervalle \(\left]x - \frac{1}{k}, x + \frac{1}{k}\right[\) contient une infinité de rationnels. On peut donc y choisir un terme d’indice strictement supérieur à l’indice choisi à l’étape précédente. La sous-suite ainsi construite tend vers \(x\).</p>
+						</details>
+					</li>
+					<li data-topic="topologie">
+						<!-- src/colles/2024/s5/public_corr.pdf#page=3 -->
+						<p>Existe-t-il une application continue et injective de \([0,1]^2\) dans \([0,1]\) ?</p>
+						<details>
+							<summary>Voir la solution</summary>
+							<p>Non. Si une telle application existait, l’image du carré serait un intervalle contenant au moins deux points, par connexité et injectivité. Choisissons un point intérieur à cet intervalle et retirons du carré son unique antécédent.</p>
+							<p>Le carré privé d’un point reste connexe par arcs. On peut toujours relier deux points par une ligne brisée qui évite le point retiré. Or son image serait un intervalle privé d’un point intérieur, donc non connexe. C’est impossible par continuité.</p>
+						</details>
+					</li>
+					<li data-topic="topologie">
+						<!-- src/colles/2024/s5/public_corr.pdf#page=1 -->
+						<p>Soit \(C\) une partie convexe, compacte et non vide d’un espace vectoriel normé. Montrer que toute application \(1\)-lipschitzienne \(f\) de \(C\) dans \(C\) admet un point fixe.</p>
+						<details>
+							<summary>Voir la solution</summary>
+							<p>Fixons \(a \in C\). Pour \(n \geq 2\), définissons \[ f_n(x) = \frac{(n-1)f(x) + a}{n}. \] Par convexité, \(f_n\) envoie \(C\) dans lui-même. Elle est contractante de rapport \(1 - \frac{1}{n}\).</p>
+							<p>Comme \(C\) est complet, le théorème du point fixe assure l’existence de \(x_n \in C\) tel que \(f_n(x_n) = x_n\). Par compacité, une sous-suite converge vers un point \(x \in C\). En passant à la limite dans l’égalité définissant ces points fixes, la continuité de \(f\) donne \(x = f(x)\).</p>
+						</details>
+					</li>
+					<li data-topic="analyse">
+						<!-- src/colles/2024/s4/public.pdf#page=2 -->
+						<p>Soit \((u_n)\) une suite positive et décroissante. Montrer que si la série \(\sum u_n\) converge, alors \(n u_n \to 0\).</p>
+						<details>
+							<summary>Voir la solution</summary>
+							<p>Posons \(m = \lfloor n/2 \rfloor\). La somme des termes d’indices \(m+1\) à \(n\) contient au moins \(n/2\) termes, tous supérieurs ou égaux à \(u_n\). Ainsi, \[ 0 \leq \frac{n}{2} u_n \leq \sum_{k=m+1}^{n} u_k. \] Le membre de droite tend vers \(0\) comme différence de deux sommes partielles de même limite.</p>
+						</details>
+					</li>
+					<li data-topic="analyse">
+						<!-- src/colles/2024/s5/public_corr.pdf#page=4 -->
+						<p>Soit \(a \geq 0\). Pour \(n \geq 1\) et \(x \in [0,1]\), on pose \[ f_n(x) = n^a x^n(1-x). \] Montrer que la suite converge simplement vers \(0\). Pour quelles valeurs de \(a\) la convergence est-elle uniforme ?</p>
+						<details>
+							<summary>Voir la solution</summary>
+							<p>Pour \(x &lt; 1\), la décroissance géométrique de \(x^n\) l’emporte sur toute puissance de \(n\). En \(1\), toutes les fonctions s’annulent.</p>
+							<p>Par dérivation, le maximum est atteint en \(x_n = \frac{n}{n+1}\). On obtient \[ \|f_n\|_\infty = \frac{n^a}{n+1} \left(\frac{n}{n+1}\right)^n. \] Comme \(\left(1+\frac{1}{n}\right)^n \to e\), on a \(\|f_n\|_\infty \sim \frac{n^{a-1}}{e}\). La convergence est donc uniforme si et seulement si \(a &lt; 1\).</p>
+						</details>
+					</li>
+					<li data-topic="analyse">
+						<!-- src/colles/2024/s6/public_corr.pdf#page=3 -->
+						<p>Sur un intervalle \(I\), une suite de fonctions continues \((f_n)\) converge uniformément vers \(f\). Soit \((x_n)\) une suite de points de \(I\) convergeant vers \(x \in I\). Montrer que \((f_n(x_n))\) converge et déterminer sa limite.</p>
+						<details>
+							<summary>Voir la solution</summary>
+							<p>La différence \(f_n(x_n) - f(x_n)\) tend vers \(0\) grâce à la convergence uniforme. De plus, \(f\) est continue comme limite uniforme de fonctions continues. Ainsi \(f(x_n)\) tend vers \(f(x)\), qui est donc aussi la limite cherchée.</p>
+						</details>
+					</li>
+				</ol>
+			</section>
+		</article>
+	</main>
+	<script>
+		document.addEventListener('DOMContentLoaded', () => {
+			renderMathInElement(document.querySelector('.exercises'));
+		});
 
-					</footer>
-				</body>
-				</html>
+		const topics = document.querySelector('.topics');
+		const buttons = topics.querySelectorAll('button');
+		const exercises = document.querySelectorAll('.exercises li');
+		for (const button of buttons) {
+			button.addEventListener('click', () => {
+				for (const option of buttons) {
+					option.setAttribute('aria-pressed', option === button);
+				}
+				const topic = button.dataset.topic;
+				for (const exercise of exercises) {
+					exercise.hidden = topic !== '' && exercise.dataset.topic !== topic;
+				}
+			});
+		}
+		topics.hidden = false;
+
+		for (const solution of document.querySelectorAll('.exercises details')) {
+			solution.addEventListener('toggle', () => {
+				solution.querySelector('summary').textContent = solution.open ? 'Masquer la solution' : 'Voir la solution';
+			});
+		}
+	</script>
+</body>
+</html>

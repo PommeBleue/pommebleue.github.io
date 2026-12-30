@@ -1,0 +1,82 @@
+.topics:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4em 1.2em;
+    border-bottom: 1px solid #dcd5cd;
+    font-size: .95rem;
+}
+
+.topics button {
+    background: transparent;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    padding: .5em 0;
+    font: inherit;
+    color: #585461;
+    cursor: pointer;
+}
+
+.topics button[aria-pressed="true"],
+.topics button:hover {
+    color: var(--blue-link);
+    border-color: currentColor;
+}
+
+.exercises {
+    padding-left: 1.6em;
+    line-height: 1.55;
+}
+
+.exercises li {
+    margin: 1.5em 0;
+}
+
+.exercises li::marker {
+    color: var(--blue-link);
+    font-weight: bold;
+}
+
+.exercises p {
+    margin: .6em 0;
+}
+
+.exercises summary {
+    width: fit-content;
+    cursor: pointer;
+    color: var(--blue-link);
+    padding: .3em 0;
+}
+
+.exercises summary:hover {
+    text-decoration: underline dotted;
+}
+
+.exercises details[open] {
+    background: var(--central-background);
+    border-left: 2px solid var(--blue-link);
+    padding: .3em 1em .5em;
+}
+
+.exercises .katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: .25em 0;
+    margin: .65em 0;
+}
+
+.exercises .katex-display > .katex {
+    width: max-content;
+    margin: auto;
+}
+
+@media (max-width: 560px) {
+    .topics:not([hidden]) {
+        justify-content: space-between;
+        gap: .35em;
+    }
+
+    .exercises details[open] {
+        margin-left: -1.6em;
+        padding-inline: .65em;
+    }
+}
