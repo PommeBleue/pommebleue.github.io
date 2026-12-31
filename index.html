@@ -5,6 +5,9 @@
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1" name="viewport"/>
     <title> Amar Ahmane &bull; Home </title>
+    <link href="vendor/katex/katex.min.css" rel="stylesheet"/>
+    <script defer src="vendor/katex/katex.min.js"></script>
+    <script defer src="vendor/katex/contrib/auto-render.min.js"></script>
     <link href="css/style.css" rel="stylesheet"/>
     <link href="css/fonts.css" rel="stylesheet"/>
 </head>
@@ -28,7 +31,7 @@
                     <p>
                       I am currently a student at <a href="https://ens-paris-saclay.fr">ENS Paris-Saclay</a>, 
                       persuing a second year of masters in Mathematics (M2).
-                      My academic interests primarily include Optimisation, Functional and Numerical Analysis and the study of SPDEs and SDEs.
+                      My academic interests primarily include Probability theory, Stochastic analysis on Manifolds, weak convergence of probability measures, Ergodic theory, Geometric Numerical Integration and Computational Probability.
                   </p>
                   <p>
                       As the title says, this is my personal web page. 
@@ -44,11 +47,12 @@
               <strong>Langevin diffusions on compact Lie groups</strong><br/>
               <em>M1 research internship, July 2025</em>
           </p>
-          <p>
-              When we simulate a random rotation for a long time, how close are the averages
-              we compute to their equilibrium values? During my M1 internship, I studied how
-              the choice of time step affects these averages. I compared five numerical methods
-              for rotations in two and three dimensions.
+          <p id="m1-abstract">
+              Let \(G\) be a compact connected Lie group and \(V\colon G \to \mathbb{R}\)
+              a smooth potential. For kinetic Langevin dynamics on \(T^*G\), we prove that
+              the Lie&ndash;Trotter scheme with a symplectic Euler step admits a unique
+              invariant probability measure for every step size \(h > 0\). This measure
+              coincides with the Gibbs measure if and only if \(V\) is constant.
           </p>
           <p>
               <a href="rapports.html#m1">Methods and results</a> &middot;
@@ -59,5 +63,10 @@
 <footer>
     <p>Last updated on Tue 16 Dec 2025, 11:25:39. by <a href="https://github.com/PommeBleue/pommebleue.github.io/6a8cf0cc0e291f08708942424741e2e24bfe0884">6a8cf0cc0e29</a></p>
 </footer>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        renderMathInElement(document.getElementById('m1-abstract'));
+    });
+</script>
 </body>
 </html>

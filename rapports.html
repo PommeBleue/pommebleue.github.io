@@ -5,6 +5,9 @@
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1" name="viewport"/>
     <title> Amar Ahmane &bull; Reports </title>
+    <link href="vendor/katex/katex.min.css" rel="stylesheet"/>
+    <script defer src="vendor/katex/katex.min.js"></script>
+    <script defer src="vendor/katex/contrib/auto-render.min.js"></script>
     <link href="css/style.css" rel="stylesheet"/>
     <link href="css/fonts.css" rel="stylesheet"/>
 </head>
@@ -53,35 +56,51 @@
             </figure>
             <h4 id="m1">M1 research internship &mdash; Langevin diffusions on compact Lie groups</h4>
             <p>
-                During my M1 in the Jacques Hadamard programme, I worked under the supervision of
+                <em>End-of-year research internship in the M1 Jacques Hadamard programme, supervised by
                 <a href="https://staff.fnwi.uva.nl/s.g.cox/">Sonja Cox</a> and
-                <a href="https://www.uva.nl/en/profile/l/u/e.luesink/e.luesink.html">Erwin Luesink</a>.
-                I studied how discretising Langevin dynamics on a compact connected Lie group
-                changes its equilibrium distribution.
+                <a href="https://www.uva.nl/en/profile/l/u/e.luesink/e.luesink.html">Erwin Luesink</a>.</em>
             </p>
-            <p>
-                For kinetic Langevin dynamics, I verified H&ouml;rmander&rsquo;s condition for every
-                smooth potential and showed that the Gibbs measure is the unique invariant
-                probability measure. I then studied a Lie&ndash;Trotter splitting that alternates
-                Hamiltonian motion with friction and noise. Both steps preserve the Gibbs measure
-                when solved exactly. Replacing the Hamiltonian flow with a symplectic Euler step
-                preserves it only when the potential is constant.
-            </p>
-            <p>
-                The resulting bias depends on what we measure. For the rate of change of potential
-                energy along the Hamiltonian flow, I showed that a time transformation of symplectic
-                Euler cancels the first-order bias. I also compared five schemes on SO(2) and SO(3).
-                In these experiments, halving the time step roughly divided the error in the mean
-                potential energy by four for the transformed scheme.
-            </p>
+            <div id="m1-abstract">
+                <p>
+                    Let \(G\) be a compact connected Lie group with a bi-invariant Riemannian
+                    metric and \(V \in C^\infty(G)\) a potential. For kinetic Langevin dynamics
+                    on \(T^*G\), we verify the parabolic H&ouml;rmander condition and prove
+                    that the Gibbs measure \(\pi_\beta\) is the unique invariant probability measure.
+                </p>
+                <p>
+                    The Hamiltonian and Ornstein&ndash;Uhlenbeck subflows of the
+                    Lie&ndash;Trotter splitting both preserve \(\pi_\beta\).
+                    Replacing the Hamiltonian flow by a symplectic Euler step yields a Markov
+                    chain with a unique invariant probability measure \(\pi_h\) for every
+                    step size \(h > 0\). We prove that \(\pi_h = \pi_\beta\) if and only if
+                    \(V\) is constant.
+                </p>
+                <p>
+                    The derivative \(X_H V\) of the potential along the Hamiltonian flow has
+                    mean zero under \(\pi_\beta\). As \(h \to 0\), we obtain
+                    \[
+                        \pi_h(X_H V) = \tfrac{h}{2}\,\pi_\beta(\|\nabla V\|^2) + o(h).
+                    \]
+                    Applying the time transformation of
+                    <a href="https://www.unige.ch/~vilmart/paper_langevin_splitting.pdf#page=13">Abdulle,
+                    Vilmart and Zygalakis</a> to the symplectic Euler step cancels this
+                    first-order bias. For the transformed scheme on \(\mathrm{SO}(2)\) and
+                    \(\mathrm{SO}(3)\), the observed absolute error in the mean potential
+                    energy scaled approximately as \(h^2\).
+                </p>
+            </div>
             <p>
                 <a href="src/rapports/m1report.pdf">Towards a Lie&ndash;Trotter splitting analysis
                 for Langevin diffusions on compact Lie groups</a> (PDF, July 2025)
                 <!-- &middot; <a href="">GitHub repository</a> -->
             </p>
             <figure>
-                <img alt="SO3 Langevin" src="src/img/plotb05.png"/> <img alt="SO3 Langevin" src="src/img/plotb06.png"/>
-                <figcaption> Simulated Position and Momentum Langevin Equations on SO(3) using St&ouml;rmer-Verlet and Symplectic Euler Methods.</figcaption>
+                <img alt="Orthogonality error, Hamiltonian and trajectories for MSE and PSE on SO(3)" src="src/img/plotb05.png"/>
+                <img alt="Orthogonality error, Hamiltonian and trajectories for MSV and PSV on SO(3)" src="src/img/plotb06.png"/>
+                <figcaption>
+                    Simulations of Langevin dynamics on SO(3) using the momentum and position variants
+                    of symplectic Euler (MSE, PSE) and St&ouml;rmer&ndash;Verlet (MSV, PSV).
+                </figcaption>
             </figure>
         </article>
     </main>
@@ -89,5 +108,10 @@
         <p>Last updated on Tue 6 Jan 2026, 06:18:25. by <a href="https://github.com/PommeBleue/pommebleue.github.io/8be6aea26b2f7c7ed865e053b7189761946b8372">8be6aea26b2f</a></p>
     </footer>
     <script src="scripts/canvas.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            renderMathInElement(document.getElementById('m1-abstract'));
+        });
+    </script>
 </body>
 </html>
